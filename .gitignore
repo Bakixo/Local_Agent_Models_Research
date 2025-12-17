@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+.Rhistory
+.RData
+.Rproj.user
+
